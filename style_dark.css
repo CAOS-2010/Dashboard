@@ -1,0 +1,21 @@
+/* tema oscuro (negro + verde) */
+:root {
+    --bg: #000000;
+    --panel: #071717;
+    --text: #e6ffee;
+    --accent: #6f9eea;
+    --muted: #9ccfbf;
+  }
+  
+  [data-testid="stAppViewContainer"] > .main {
+    background: linear-gradient(180deg, var(--bg), #031013) !important;
+    color: var(--text) !important;
+  }
+  [data-testid="stSidebar"] {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+  }
+  h1, h2, h3, h4 { color: var(--accent) !important; }
+  [data-testid="stMetricValue"] { color: var(--accent) !important; }
+  div[role="tablist"] > button[aria-selected="true"] { border-bottom: 3px solid var(--accent) !important; }
+  

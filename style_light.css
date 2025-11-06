@@ -1,0 +1,41 @@
+/* tema claro (blanco) */
+:root {
+    --bg: #ffffff;
+    --panel: #f7faf7;
+    --text: #0b2b1a;
+    --accent: #6f9eea;
+    --muted: #86ebf6;
+  }
+  
+  [data-testid="stAppViewContainer"] > .main {
+    background: linear-gradient(180deg, var(--bg), #f0faf2) !important;
+    color: var(--text) !important;
+  }
+  [data-testid="stSidebar"] {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+  }
+  h1, h2, h3, h4 { color: var(--accent) !important; }
+  [data-testid="stMetricValue"] { color: var(--accent) !important; }
+  div[role="tablist"] > button[aria-selected="true"] { border-bottom: 3px solid var(--accent) !important; }
+  
+  /* tema claro (blanco) */
+:root {
+    --bg: #ffffff;
+    --panel: #f7faf7;
+    --text: #0b2b1a;
+    --accent: #6f9eea;
+    --muted: #86ebf6;
+  }
+  
+  [data-testid="stAppViewContainer"] > .main {
+    background: linear-gradient(180deg, var(--bg), #f0faf2) !important;
+    color: var(--text) !important;
+  }
+  [data-testid="stSidebar"] {
+    background: var(--panel) !important;
+    color: var(--text) !important;
+  }
+  h1, h2, h3, h4 { color: var(--accent) !important; }
+  [data-testid="stMetricValue"] { color: var(--accent) !important; }
+  div[role="tablist"] > button[aria-selected="true"] { border-bottom: 3px solid var(--accent) !important; }
